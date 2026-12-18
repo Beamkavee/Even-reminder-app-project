@@ -1,5 +1,3 @@
-# Even-reminder-app-project
-project final exam in college
 # Prompt AI
 1. 12/12/2026 : prompt : -grill me ສ້າງຫນ້າຕາແອັບreminder ໃນ flutter ແລ້ວສ້າງເປັນ Dev plan | ຜົນລັບ: ສ້າງ Dev plan | AI ທີ່ໃຊ້ : Gemini
 2. 12/12/2026 : ສົ່ງDev planໃຫ້ Codex ແລ້ວ prompt ວ່າ :"ອີງຕາມ Dev Plan ນີ້ ຊ່ວຍຂຽນ Phase 1 ແລະ Phase 2 (models/reminder_event.dart ແລະ services/database_helper.dart) ໃຊ້ sqflite ໃຫ້ແດ່" | ຜົນລັບ: ໄດ້codeພ້ອມໃຊ້ງານ | AI ທີ່ໃຊ້ : Codex
